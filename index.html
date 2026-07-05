@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>马来西亚外派 IT 手记 | AI Knowledge Explorer</title>
+    <meta
+      name="description"
+      content="一个外派至马来西亚的 IT 工作者个人主页，记录工作现场、跨文化生活与 AI 知识探索。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="回到首页">
+        <span class="brand-mark">MY</span>
+        <span>
+          <strong>Malaysia IT Log</strong>
+          <small>Work · Life · AI</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#dispatch">外派现场</a>
+        <a href="#journal">日志</a>
+        <a href="#ai-map">AI 路线</a>
+        <a href="#about">关于</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="assets/hero-malaysia-ai.png"
+          alt="马来西亚城市夜景中，一位 IT 工作者在桌前探索 AI 技术"
+        />
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Expat IT Worker in Malaysia</p>
+          <h1 id="hero-title">在马来西亚外派，把工程问题写成 AI 探索日志</h1>
+          <p class="hero-copy">
+            记录跨文化协作、生产系统、热带城市生活，以及从云平台、数据工程到生成式 AI 的持续学习。
+          </p>
+          <div class="hero-actions" aria-label="页面快捷入口">
+            <a class="button primary" href="#journal">查看外派日志</a>
+            <a class="button secondary" href="#ai-map">打开 AI 知识地图</a>
+          </div>
+        </div>
+        <aside class="hero-status" aria-label="当前状态">
+          <div>
+            <span>Location</span>
+            <strong>Kuala Lumpur / Proton City</strong>
+          </div>
+          <div>
+            <span>Focus</span>
+            <strong>IT Delivery · AI Learning</strong>
+          </div>
+          <div>
+            <span>Malaysia Time</span>
+            <strong id="local-time">--:--</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section dispatch" id="dispatch" aria-labelledby="dispatch-title">
+        <div class="section-heading">
+          <p class="eyebrow">Dispatch Board</p>
+          <h2 id="dispatch-title">外派生活的三个坐标</h2>
+        </div>
+        <div class="dispatch-grid">
+          <article class="dispatch-card">
+            <span class="card-index">01</span>
+            <h3>工作现场</h3>
+            <p>跨部门需求、系统上线、生产问题复盘，把复杂交付拆成可追踪、可复用、可沉淀的工程节奏。</p>
+          </article>
+          <article class="dispatch-card">
+            <span class="card-index">02</span>
+            <h3>马来西亚日常</h3>
+            <p>从午后雷阵雨到 Mamak 夜宵，从办公室英语会议到周末城市漫步，记录适应与观察。</p>
+          </article>
+          <article class="dispatch-card">
+            <span class="card-index">03</span>
+            <h3>AI 知识探索</h3>
+            <p>围绕 LLM、RAG、Agent、评测与自动化，把新技术变成能服务真实业务的工作方法。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section journal" id="journal" aria-labelledby="journal-title">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow">Field Notes</p>
+            <h2 id="journal-title">最新日志</h2>
+          </div>
+          <div class="filter-group" role="group" aria-label="筛选日志类型">
+            <button class="filter-button active" type="button" data-filter="all">全部</button>
+            <button class="filter-button" type="button" data-filter="work">工作</button>
+            <button class="filter-button" type="button" data-filter="life">生活</button>
+            <button class="filter-button" type="button" data-filter="ai">AI</button>
+          </div>
+        </div>
+
+        <div class="journal-grid" id="journal-grid">
+          <article class="journal-card" data-category="work">
+            <span class="tag">工作</span>
+            <time datetime="2026-05-17">2026.05</time>
+            <h3>一次跨时区上线前的系统检查清单</h3>
+            <p>把接口依赖、回滚路径、监控指标和现场沟通拆成一张可复用的 go-live checklist。</p>
+          </article>
+          <article class="journal-card" data-category="life">
+            <span class="tag">生活</span>
+            <time datetime="2026-04-28">2026.04</time>
+            <h3>雨季通勤里的 Kuala Lumpur 节奏</h3>
+            <p>在热带雨、轻轨、 Grab 和办公室茶水间之间，重新校准自己对时间和距离的体感。</p>
+          </article>
+          <article class="journal-card" data-category="ai">
+            <span class="tag">AI</span>
+            <time datetime="2026-04-12">2026.04</time>
+            <h3>把 RAG 做成团队知识入口</h3>
+            <p>从文档清洗、向量检索、答案引用到评测集，探索让 AI 真正进入 IT 支持流程的方法。</p>
+          </article>
+          <article class="journal-card" data-category="work">
+            <span class="tag">工作</span>
+            <time datetime="2026-03-20">2026.03</time>
+            <h3>外派团队里的需求翻译</h3>
+            <p>技术语言、业务语言与本地表达之间，经常需要一层更耐心的上下文转换。</p>
+          </article>
+          <article class="journal-card" data-category="life">
+            <span class="tag">生活</span>
+            <time datetime="2026-03-06">2026.03</time>
+            <h3>周末去找一杯不赶时间的 Kopi</h3>
+            <p>离开工位之后，城市才慢慢展开：咖啡店、旧街区、夜市和朋友推荐的小店。</p>
+          </article>
+          <article class="journal-card" data-category="ai">
+            <span class="tag">AI</span>
+            <time datetime="2026-02-16">2026.02</time>
+            <h3>从 Prompt 到 Agent 的学习笔记</h3>
+            <p>不只关注“问得更好”，也关注工具调用、任务拆解、记忆、评测和失败恢复。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section ai-map" id="ai-map" aria-labelledby="ai-title">
+        <div class="section-heading">
+          <p class="eyebrow">AI Knowledge Map</p>
+          <h2 id="ai-title">面向 IT 工作者的 AI 学习路线</h2>
+        </div>
+        <div class="map-layout">
+          <article class="map-card">
+            <h3>基础层</h3>
+            <ul>
+              <li>Python、SQL、数据结构与 API 基础</li>
+              <li>概率统计、向量空间、模型基本概念</li>
+              <li>云平台、容器、日志与监控体系</li>
+            </ul>
+          </article>
+          <article class="map-card highlighted">
+            <h3>工程层</h3>
+            <ul>
+              <li>RAG、向量数据库、检索评估</li>
+              <li>LLM API、函数调用、Agent 工作流</li>
+              <li>安全边界、成本治理、可观测性</li>
+            </ul>
+          </article>
+          <article class="map-card">
+            <h3>应用层</h3>
+            <ul>
+              <li>知识库问答、工单摘要、代码辅助</li>
+              <li>自动化巡检、报表生成、异常解释</li>
+              <li>团队培训、标准流程与经验复盘</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="about-copy">
+          <p class="eyebrow">About This Space</p>
+          <h2 id="about-title">这是一个给自己留痕的主页</h2>
+          <p>
+            外派不是简单换一个办公地点，而是把技术判断、沟通方式和生活秩序都放进新的环境里重新校准。
+            这里会持续记录马来西亚的工作现场、生活观察，以及一个 IT 工作者追赶 AI 浪潮时的真实学习轨迹。
+          </p>
+        </div>
+        <div class="about-panel" aria-label="个人关键词">
+          <div>
+            <span>Role</span>
+            <strong>IT Project / System Delivery</strong>
+          </div>
+          <div>
+            <span>Base</span>
+            <strong>Malaysia</strong>
+          </div>
+          <div>
+            <span>Learning</span>
+            <strong>AI · Automation · Knowledge Systems</strong>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Malaysia IT Log. Built for work notes, life records, and AI learning.</p>
+      <a href="#top">回到顶部</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
